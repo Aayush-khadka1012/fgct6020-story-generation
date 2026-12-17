@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n": 2,
+  "seed": 42,
+  "attempts": 3,
+  "conditions": "A,B,C,D,E",
+  "limit_premises": 5,
+  "tag": "v2_3",
+  "resume": false,
+  "skip_llm": false,
+  "mock_llm": false
+}

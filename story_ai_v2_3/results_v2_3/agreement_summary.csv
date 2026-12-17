@@ -1,0 +1,13 @@
+criterion,n,human_mean,ai_mean,mean_abs_diff,exact_%,within1_%
+coherence_1to5,20,2.1,2.25,0.25,75,100
+premise_fidelity_1to5,20,2.3,2.15,0.55,50,95
+originality_1to5,20,1.9,1.95,0.25,75,100
+narrative_structure_1to5,20,2.45,2.05,0.4,65,95
+cultural_fit_1to5,20,2.25,2.2,0.35,65,100
+
+condition,n,human_overall,ai_overall
+A_markov,5,1.52,1.44
+B_llm_plain,5,2.52,2.12
+C_llm_structured,1,2.6,2.2
+D_plan_and_check,3,1.93,2.27
+E_checked_no_plan,6,2.57,2.6

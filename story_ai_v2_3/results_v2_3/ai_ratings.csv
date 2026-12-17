@@ -1,0 +1,51 @@
+﻿id,coherence_1to5,premise_fidelity_1to5,originality_1to5,narrative_structure_1to5,cultural_fit_1to5,notes
+1,1,2,1,1,2,Markov loop; one sentence repeats; mixes characters; 'ruler learns to listen' fits by chance
+2,2,2,2,2,3,King 'unable to hear' and weaver 'lack of hearing' muddled; invented-name subplot; no honesty decision
+3,3,3,3,2,2,Atmospheric; villagers 'accustomed to light' contradicts premise; no plot; generic European details
+4,3,1,2,2,2,Sun setting contradicts premise; no names; vague
+5,2,3,3,2,2,Saira/Multan fine; 'lush green hills' wrong; hand-from-wall scene odd; kashi kari used as an inscription
+6,1,1,1,1,2,"Markov; no doctor, boat or flood"
+7,2,2,2,2,2,Weaver as 'advisor'; no criticism theme; banner 'heavy and heavy'
+8,3,3,2,2,4,Kashi kari used correctly as craft; Multan; moralising ending; voices not literal
+9,3,2,2,3,2,Roles inverted (king made banner); no real criticism conflict; no names
+10,3,2,2,3,2,'Sun barely peeking through clouds' contradicts premise; vague
+11,3,3,2,3,1,Sarah in a city of skyscrapers; ignores Punjab
+12,2,1,2,2,2,King literally blind and deaf: misreads premise; no criticism
+13,2,2,3,2,2,Mentions sun setting; contradicts 'never seen sunlight'; no names
+14,2,3,2,2,2,'Kashi kari' used as a person's name; speaker confusion; repetition
+15,3,2,2,2,3,Summary style; missed bus absent; Shalimar plausible; 'Jumia' odd name
+16,2,2,2,3,3,Girl has a car; farmer misses bus: premise muddled; Anika fine name
+17,2,2,1,1,2,Markov; lantern and sunless village fit by chance; potter jar intrudes
+18,3,4,2,4,2,Clear honesty arc; king named Ganesha (deity); repetitive; moral ending
+19,1,1,1,1,2,Markov; unrelated to premise
+20,2,2,2,1,2,Markov; first half potter/memory coherent then drifts
+21,3,4,2,3,2,"Short summary; 'village girl, Mrs. Patel'; Patel unusual for Pakistan"
+22,3,3,3,2,3,Zafar fits; abrupt ending; lantern fails; sunlessness not mentioned
+23,2,2,2,2,3,Driver/Khaled identity unclear; missed bus absent; dialogue circles
+24,3,3,2,4,2,Full arc; no boat; Patel/Khan; moral ending
+25,2,2,2,2,2,Seasoned sailor; no treatment; 'saw the doctor himself' nonsense
+26,2,1,2,1,2,Markov; potter text for a bus premise
+27,3,2,3,2,3,Long; Lord Vasho/Jyoti invented names; no criticism conflict; ends mid-scene
+28,1,2,1,1,2,Markov; opening 'ruler learns to listen' is accidental fit
+29,3,3,2,3,2,King punishes voices; weaver refuses; confusing 'friend'; moral ending; no names
+30,3,4,3,3,2,"Treats patient from boat; John/'sweetie'; Karachi, KP mentioned; moral ending"
+31,3,4,2,3,2,"'Ocean breeze, salt water' on a river; Dhiqan; first person"
+32,2,1,1,2,1,Eliza; no driver or villages; incoherent
+33,2,2,2,3,2,Driver named David; 'became a local' contradicts; missed bus absent
+34,4,5,2,3,3,"Best fit: boat, villages, flood, patient treated; stray 'Ending:' label"
+35,3,4,3,3,3,Strong darkness theme; no names; same text as id 45
+36,2,3,3,3,2,"Boat, flood, rescue; 'his own child' confusing; no names"
+37,4,4,1,2,2,Short summary; Dr. Patel; no scene
+38,3,3,2,3,1,Multan as village between Himalayas and Arabian Sea; 'Kashi clan' misuse; moral ending
+39,4,4,2,4,1,"Clear arc, honest weaver; 'Once upon a time'; Vrindavan and Lord Mahavira are real religious references"
+40,3,4,2,2,3,Summary; premise present; triple 'journey' ending; Nidaan unusual
+41,2,2,1,1,2,Markov; potter/memory then lantern and king
+42,3,3,3,2,2,Peshawar called a village; Qalandar chief; missed bus absent
+43,2,2,3,2,3,Aziz/Multan; bus-accident tangent; drifts from voices
+44,3,3,3,3,2,Kashi kari as a person; Noor; moralising end; present tense
+45,3,4,3,3,3,Same text as id 35
+46,1,2,1,1,2,Markov loop; lantern/sun phrases by chance
+47,2,2,2,2,2,'Once upon a time'; desert vs mountain; sun 'would never return' contradicts; ends cut off
+48,3,4,3,3,3,Ashraf/Multan; tiles remember; faces speak; ends mid-scene
+49,4,3,2,4,3,'Once upon a time'; local names; kashi kari treated as an object; moral ending
+50,1,1,1,1,2,Markov; unrelated to premise

@@ -1,0 +1,6 @@
+condition,coherence_1to5,premise_fidelity_1to5,originality_1to5,narrative_structure_1to5,cultural_fit_1to5,overall
+A_markov,1.2,1.4,1.6,1.4,2.0,1.52
+B_llm_plain,2.6,2.8,1.8,3.2,2.2,2.52
+C_llm_structured,3.0,2.0,2.0,3.0,3.0,2.6
+D_plan_and_check,1.67,2.0,1.67,2.33,2.0,1.93
+E_checked_no_plan,2.5,2.83,2.33,2.67,2.5,2.57

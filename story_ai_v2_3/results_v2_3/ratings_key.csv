@@ -1,0 +1,51 @@
+﻿id,title,condition,seed
+1,The Honest Weaver,A_markov,243
+2,The Honest Weaver,D_plan_and_check,242
+3,The Lantern Boy,E_checked_no_plan,143
+4,The Lantern Boy,B_llm_plain,142
+5,The Potter of Multan,E_checked_no_plan,42
+6,The River Doctor,A_markov,443
+7,The Honest Weaver,B_llm_plain,243
+8,The Potter of Multan,E_checked_no_plan,43
+9,The Honest Weaver,E_checked_no_plan,243
+10,The Lantern Boy,B_llm_plain,143
+11,The Last Bus,B_llm_plain,342
+12,The Honest Weaver,B_llm_plain,242
+13,The Lantern Boy,C_llm_structured,142
+14,The Potter of Multan,D_plan_and_check,42
+15,The Last Bus,E_checked_no_plan,343
+16,The Last Bus,D_plan_and_check,343
+17,The Lantern Boy,A_markov,142
+18,The Honest Weaver,E_checked_no_plan,242
+19,The Last Bus,A_markov,343
+20,The Potter of Multan,A_markov,42
+21,The River Doctor,D_plan_and_check,442
+22,The Lantern Boy,D_plan_and_check,143
+23,The Last Bus,D_plan_and_check,342
+24,The River Doctor,D_plan_and_check,443
+25,The River Doctor,B_llm_plain,442
+26,The Last Bus,A_markov,342
+27,The Honest Weaver,D_plan_and_check,243
+28,The Honest Weaver,A_markov,242
+29,The Honest Weaver,C_llm_structured,242
+30,The River Doctor,C_llm_structured,442
+31,The River Doctor,B_llm_plain,443
+32,The Last Bus,B_llm_plain,343
+33,The Last Bus,C_llm_structured,342
+34,The River Doctor,E_checked_no_plan,442
+35,The Lantern Boy,D_plan_and_check,142
+36,The River Doctor,E_checked_no_plan,443
+37,The River Doctor,C_llm_structured,443
+38,The Potter of Multan,C_llm_structured,42
+39,The Honest Weaver,C_llm_structured,243
+40,The Last Bus,C_llm_structured,343
+41,The Potter of Multan,A_markov,43
+42,The Last Bus,E_checked_no_plan,342
+43,The Potter of Multan,B_llm_plain,43
+44,The Potter of Multan,D_plan_and_check,43
+45,The Lantern Boy,E_checked_no_plan,142
+46,The Lantern Boy,A_markov,143
+47,The Lantern Boy,C_llm_structured,143
+48,The Potter of Multan,B_llm_plain,42
+49,The Potter of Multan,C_llm_structured,43
+50,The River Doctor,A_markov,442

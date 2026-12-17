@@ -1,0 +1,9 @@
+condition,once_upon,western_name,truncated,too_short,too_long,forbidden_word,low_coverage,moral_ending,n
+A_markov,0,0,0,1,0,2,8,0,10
+B_llm_plain,0,2,3,0,5,3,1,1,10
+C_llm_structured,3,2,2,3,3,2,0,2,10
+D_plan_and_check,0,0,2,1,2,0,0,2,10
+E_checked_no_plan,0,0,1,0,3,0,0,1,10
+
+D plan_valid,9,10
+D planner tries,"{'ok': 9, 'western_name': 4, 'low_coverage': 2}"
